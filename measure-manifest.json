@@ -2,10 +2,10 @@
  "manifest_id": "JAH-GRID-MANIFEST",
  "site": "The Signature Image Grid and Measure",
  "site_number": 37,
- "updated": "2026-11-30T07:48:50Z",
- "total_records": 117000,
+ "updated": "2026-11-30T09:48:56Z",
+ "total_records": 117240,
  "goal": 1000000,
- "remaining_to_goal": 883000,
- "progress": "117000 / 1000000 MEASUREMENTS",
+ "remaining_to_goal": 882760,
+ "progress": "117240 / 1000000 MEASUREMENTS",
  "data": "data/measures/"
 }
